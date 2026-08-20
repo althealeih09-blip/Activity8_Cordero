@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "leaflet/dist/leaflet.css";
+
+body {
+  margin: 0;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  background: #fff7fa;
+  color: #3f2933;
+}
+
+.pink-background {
+  background: #fff7fa;
+  min-height: 100vh;
+}
+
+.pink-header {
+  background: linear-gradient(
+    135deg,
+    #d94f87,
+    #c83d78
+  );
+  color: white;
+  box-shadow: 0 2px 10px rgba(190, 24, 93, 0.12);
+}
+
+.header-subtitle {
+  color: #fce7f3;
+  font-size: 0.9rem;
+}
+
+.student-counter {
+  background: white !important;
+  color: #be185d !important;
+  border: none !important;
+  border-radius: 20px !important;
+  padding: 9px 17px !important;
+  font-weight: 600;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title-accent {
+  width: 4px;
+  height: 42px;
+  background: #d94f87;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.map-header {
+  padding: 20px;
+  background: white;
+  border-bottom: 1px solid #f8dce8;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #e9c4d4 !important;
+  border-radius: 8px !important;
+  padding: 10px 12px !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #d94f87 !important;
+  box-shadow:
+    0 0 0 0.2rem
+    rgba(217, 79, 135, 0.12) !important;
+}
+
+.form-label {
+  color: #4b3040;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #d94f87 !important;
+  border-color: #d94f87 !important;
+  border-radius: 8px !important;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #c83d78 !important;
+  border-color: #c83d78 !important;
+}
+
+.table-primary {
+  --bs-table-bg: #fce7f3 !important;
+  --bs-table-color: #831843 !important;
+}
+
+.table {
+  border-color: #f1d5e1 !important;
+}
+
+.table tbody tr:hover {
+  --bs-table-hover-bg: #fff4f8 !important;
+}
+
+.table-counter {
+  background: #fce7f3 !important;
+  color: #be185d !important;
+  border-radius: 20px !important;
+  padding: 9px 16px !important;
+  font-weight: 600;
+}
+
+.btn-danger {
+  border-radius: 7px !important;
+}
+
+.card {
+  border-color: transparent !important;
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 500px;
+  z-index: 1;
+}
+
+footer {
+  color: #7a6470;
+}
+
+@media (max-width: 768px) {
+  .pink-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .leaflet-container {
+    height: 400px;
+  }
+}
